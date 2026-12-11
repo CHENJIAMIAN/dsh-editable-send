@@ -74,7 +74,7 @@ plugin_manager install_bundle --target <这个仓库的绝对路径>
 
 ## 兼容性
 
-- 声明 `engines.dsh: >=0.2.1-rc.2 <0.3.0`，在 DSH **0.2.1-rc.3** 的桌面版上实测可用。
+- 声明 `engines.dsh: >=0.2.1-rc.2 <0.4.0`，在 DSH **0.3.0-alpha.1** 的桌面版上实测可用。
 - 挂在槽位 `conversation.input.right`（官方描述：*Compact controls before the composer submit action*）。
   这是**可增的 list 槽位**（`replaceRisk: none`），只在发送键左边多一格，不覆盖、不替换任何官方控件。
   旧版本没有这个槽位时按钮不出现，也不会报错。

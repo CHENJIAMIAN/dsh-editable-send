@@ -72,7 +72,7 @@ Then **refresh the page once** (the browser half is plain JS, no build step). Af
 
 ## Compatibility
 
-- Declares `engines.dsh: >=0.2.1-rc.2 <0.3.0`; tested on DSH **0.2.1-rc.3** desktop.
+- Declares `engines.dsh: >=0.2.1-rc.2 <0.4.0`; tested on DSH **0.3.0-alpha.1** desktop.
 - Registered into `conversation.input.right` ("Compact controls before the composer submit action"), an
   **additive list slot** (`replaceRisk: none`): it only adds one cell left of Send and never replaces host UI.
   On builds without that slot the button simply does not appear.
